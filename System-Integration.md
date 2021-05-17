@@ -1,0 +1,1 @@
+The sensor that is used in the project is the li2dh accelerometer. The required data is the acceleration of x, y and z.
