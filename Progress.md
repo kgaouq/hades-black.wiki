@@ -1,0 +1,2 @@
+- Be able to read and display the accelerometer data
+- established connection between thingy and base 
