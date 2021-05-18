@@ -3,3 +3,5 @@
 
 Both team member will participate in training data collection and project testing.
 
+![image](https://drive.google.com/uc?export=view&id=1fSfkdyndK2Laay1reCtSxd3f4C3lAYd-)
+
