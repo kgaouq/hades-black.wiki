@@ -2,6 +2,6 @@ The Thingy 52 is able to detect the motion of objects using its in-built gyro, a
 Block-diagram of the system:\
 ![image](https://drive.google.com/uc?export=view&id=16uehRr_L6gzl_roHIIiiX29HCqLMHBoE)
 Flowchart of the hardware:\
-![image](https://drive.google.com/uc?export=view&id=1EGfTv7yhIxruomRQJ01hO90TieRrFgnS)
+![image](https://drive.google.com/uc?export=view&id=1EGfTv7yhIxruomRQJ01hO90TieRrFgnS)\
 Flowchart of the PC software:\
 ![image](https://drive.google.com/uc?export=view&id=1u3BcUMwe838wFJYs5YxGDQyShc22ybTS)
