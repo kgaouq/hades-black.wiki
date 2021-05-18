@@ -3,5 +3,5 @@ The sensors to be used in this project:
 For the initial design, 3 Thingy52 will each be put on the following body parts:
     - left wrist
     - left leg
-    - head \n\n
+    - head \\
 The readings on these sensors will then be processed to classify wear's current activities. 
