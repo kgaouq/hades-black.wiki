@@ -4,4 +4,5 @@ The training accelerometer data of the following activities will be collected to
 - standing 
 - walking 
 - running
+
 For each activity, multiple sets of data is collected within a 1 minute time frame to ensure we have sufficient stable datasets. 
