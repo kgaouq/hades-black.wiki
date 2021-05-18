@@ -1,2 +1,2 @@
-- Be able to read and display the accelerometer data
-- established connection between thingy and base 
+- Retrieved and displayed sensor data on RTT console @ 10Hz
+- Established connection between thingy and base 
